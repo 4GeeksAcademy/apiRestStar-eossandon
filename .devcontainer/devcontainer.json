@@ -30,10 +30,10 @@
 			}
 	},
 
-	"onCreateCommand": "cp -n .env.example .env && pipenv install",
+	"onCreateCommand": "",
 
 	// Use 'postCreateCommand' to run commands after the container is created.
-	"postCreateCommand": "pipenv install && bash database.sh && python docs/assets/welcome.py",
+	"postCreateCommand": "",
 
 	// Configure tool-specific properties.
 	// "customizations": {},
